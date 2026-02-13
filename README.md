@@ -53,6 +53,8 @@ python py/flash_helpers/test/test.py
 
 Performance is represented as a percentage of the **Official Flash Attention 2** TFLOPs.
 
+
+
 | Kernel Iteration | A100 <br>
 
 <br> `seq_len = 4096` | A100 <br>
@@ -79,6 +81,6 @@ Performance is represented as a percentage of the **Official Flash Attention 2**
 | 13. Iterating Backwards | 97.6% | 98.8% | 101.5% | 101.2% |
 | 14. Cache Configuration | 97.7% | 99.1% | 101.5% | 101.2% |
 | 15. Tiling along `d_head` | 97.9% | 99.5% | 101.5% | 101.3% |
-| 16. Static GMEM Stride | **99.2%** | **100.4%** | **100.9%** | **100.7%** |
+| **16. Static GMEM Stride** | **99.2%** | **100.4%** | **100.9%** | **100.7%** |
 
 > *The harmonic mean is taken over sequence lengths 512, 1024, 2048, 4096, 8192, 16384.*
