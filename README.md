@@ -1,6 +1,6 @@
 # Flash Attention from Scratch: Ampere Optimization
 
-This repository accompanies the technical series **[Implementing Flash Attention from Scratch](https://lubits.ch/flash/)**. It documents a 16-step optimization journey targeting NVIDIA's Ampere architecture (A100, RTX 3090/4090), ultimately achieving performance parity with the industry-standard implementation.
+This repository documents a 16-step optimization journey targeting NVIDIA's Ampere architecture (A100, RTX 3090/4090), ultimately achieving performance parity with the industry-standard implementation.
 
 ## 🚀 Performance Highlights
 
